@@ -1,0 +1,136 @@
+ <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coded-Really</title>
+        <link rel="stylesheet" href="style.css">    
+    </head>
+    <body>
+        <h1>Perfect Day</h1>
+      
+        <br>
+     <div class="content-row">
+  <button onclick="window.location.href='content.html'" class="click-btn">CLICK ME</button>
+  
+  <p class="text-right"
+   >
+    Yaa so .. My interpretation of a perfect day is a day where I can be MYSELF TRULY and not have to worry about anything else.
+  </p>
+</div>
+        
+ 
+<!-- CHECKBOXES FOR POPUP -->
+<input type="checkbox" id="modal1">
+<input type="checkbox" id="modal2">
+<input type="checkbox" id="modal3">
+<input type="checkbox" id="modal4">
+
+<!-- 4 CORNER ICONS -->
+<!-- To add your own image: replace emoji with <img src="images/icon1.png" style="width:100%; border-radius:50%;"> -->
+<label for="modal1" class="corner-icon top-left"><img src="mem1.jpg" style="width:100%; border-radius:50%;"></label>
+<label for="modal2" class="corner-icon top-right">
+  <video autoplay loop muted playsinline style="width:100%; height:100%; border-radius:50%; object-fit:cover;">
+    <source src="diwali.mp4" type="video/mp4">
+  </video>
+</label>
+<label for="modal3" class="corner-icon bottom-left"><img src="family.jpg" style="width:100%; border-radius:50%;"></label>
+<label for="modal4" class="corner-icon bottom-right">💌</label>
+
+<!-- YOUR MIDDLE SECTION -->
+
+
+<!-- POPUP 1 -->
+<div class="popup" id="popup1">
+  <label for="modal1" class="close">×</label>
+  <input type="checkbox" id="flip1">
+  <label for="flip1" class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="mem1.jpg">
+      </div>
+      <div class="flip-back">
+        Memory 1: That beach day we laughed so much.
+      </div>
+    </div>
+  </label>
+</div>
+
+<!-- POPUP 2 -->
+<div class="popup" id="popup2">
+  <label for="modal2" class="close">×</label>
+  <input type="checkbox" id="flip2">
+  <label for="flip2" class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <video autoplay loop muted playsinline style="width:100%; height:100%; object-fit:contain; pointer-events:none;">
+          <source src="diwali.mp4" type="video/mp4">
+        </video>
+        <p style="position:absolute; bottom:5px; color:white; font-size:12px;">Tap to flip</p>
+      </div>
+      <div class="flip-back">
+        Memory 2: CELEBRATIONS.
+      </div>
+    </div>
+  </label>
+</div>
+
+<!-- POPUP 3 -->
+<div class="popup" id="popup3">
+  <label for="modal3" class="close">×</label>
+  <input type="checkbox" id="flip3">
+  <label for="flip3" class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="family.jpg" >
+      </div>
+      <div class="flip-back">
+        Memory 3: SMILESZ .
+      </div>
+    </div>
+  </label>
+</div>
+
+<!-- POPUP 4 -->
+<div class="popup" id="popup4">
+  <label for="modal4" class="close">×</label>
+  <input type="checkbox" id="flip4">
+  <label for="flip4" class="flip-card" style="width:90vw; max-width:380px; height:65vh;">
+    <div class="flip-inner">
+
+      <!-- FRONT - Heart icon -->
+      <div class="flip-front" style="background:#fff8f0; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:20px;">
+        <div style="font-size:50px;">💌</div>
+        <h3 style="margin-top:10px;">Perfect Day POVs</h3>
+        <p style="font-size:13px; color:#888; text-align:center; margin-top:8px;">Tap to see what perfect means to everyone</p>
+        <div style="margin-top:15px; padding:8px 18px; background:#ff6b81; color:white; border-radius:20px; font-size:13px;">See All →</div>
+      </div>
+
+      <!-- BACK - Random POVs -->
+      <div class="flip-back" style="background:#fff8f0; padding:15px; overflow-y:auto; display:block; text-align:left;">
+        <h3 style="text-align:center;">Perfect Day = 💭</h3>
+        
+        <div style="background:white; padding:10px 12px; border-radius:12px; margin:10px 0;">
+          <b>✨ Kiara</b><p style="font-size:13px; margin:4px 0 0;">Waking up with no alarm, chai in balcony, and no overthinking.</p>
+        </div>
+        <div style="background:white; padding:10px 12px; border-radius:12px; margin:10px 0;">
+          <b>🌧️ Aarav</b><p style="font-size:13px; margin:4px 0 0;">Rain, old playlist, and talking for hours with my person.</p>
+        </div>
+        <div style="background:white; padding:10px 12px; border-radius:12px; margin:10px 0;">
+          <b>📚 Nisha</b><p style="font-size:13px; margin:4px 0 0;">A bookstore, no deadline, just me and my thoughts.</p>
+        </div>
+        <div style="background:white; padding:10px 12px; border-radius:12px; margin:10px 0;">
+          <b>🌊 Kabir</b><p style="font-size:13px; margin:4px 0 0;">Beach sunset and knowing everyone I love is okay.</p>
+        </div>
+        <div style="background:white; padding:10px 12px; border-radius:12px; margin:10px 0;">
+          <b>☀️ You</b><p style="font-size:13px; margin:4px 0 0; color:#ff6b81;">Tap again to go back →</p>
+        </div>
+      </div>
+
+    </div>
+  </label>
+</div>
+
+
+    </body>
+</html>
